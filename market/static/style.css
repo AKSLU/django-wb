@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ae00ff; 
+    color: white;
+    padding: 15px 20px;
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-card h2 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.buy-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #ae00ff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.buy-btn:hover {
+    background-color: #ae00ff;
+}
+
+
+.orders-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.order-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.order-card:hover {
+    transform: translateY(-5px);
+}
+
+.order-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background-color: #f0f0f0;
+}
+
+.order-info {
+    padding: 15px;
+}
+
+.order-info h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.order-info p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.empty-message {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    grid-column: 1/-1;
+}
+
+.back-link {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.back-link a {
+    background-color: #ae00ff;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.back-link a:hover {
+    background-color: #ae00ff;
+}
+
+a {
+    color: #ae00ff;
+    text-decoration: none;
+}

@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>История покупок</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+<header>
+    <h1>История покупок</h1>
+</header>
+
+<div class="orders-container">
+    {% for order in orders %}
+    <div class="order-card">
+        <img src="{{ order.product.image_url }}" alt="{{ order.product.name }}">
+        <div class="order-info">
+            <h2>{{ order.product.name }}</h2>
+            <p>Количество: {{ order.quantity }}</p>
+            <p>Дата покупки: {{ order.ordered_at|date:"d.m.Y H:i" }}</p>
+            <p>Цена: {{ order.product.price }} ₽</p>
+        </div>
+    </div>
+    {% empty %}
+    <p class="empty-message">Покупок пока нет</p>
+    {% endfor %}
+</div>
+
+<div class="back-link">
+    <a href="{% url 'product_list' %}">Вернуться к товарам</a>
+</div>
+
+</body>
+</html>
